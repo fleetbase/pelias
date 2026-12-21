@@ -1,0 +1,32 @@
+{
+    "geocoding": {"version": "0.2", "attribution": "https://geocode.earth/guidelines"},
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [13.378959, 52.516158]},
+            "properties": {
+                "id": "way/518071791",
+                "gid": "openstreetmap:address:way/518071791",
+                "layer": "address",
+                "source": "openstreetmap",
+                "name": "Pariser Platz 1",
+                "housenumber": "1",
+                "street": "Pariser Platz",
+                "postalcode": "10117",
+                "confidence": 1,
+                "accuracy": "point",
+                "country": "Germany",
+                "country_a": "DEU",
+                "country_code": "de",
+                "region": "Berlin",
+                "region_a": "BE",
+                "locality": "Berlin",
+                "neighbourhood": "Mitte",
+                "label": "Pariser Platz 1, Berlin, Germany"
+            },
+            "bbox": [13.378859, 52.516058, 13.379059, 52.516258]
+        }
+    ],
+    "bbox": [13.378859, 52.516058, 13.379059, 52.516258]
+}

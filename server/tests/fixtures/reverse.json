@@ -1,0 +1,27 @@
+{
+    "geocoding": {"version": "0.2", "attribution": "https://geocode.earth/guidelines"},
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [2.320041, 48.8588897]},
+            "properties": {
+                "id": "node/1234",
+                "layer": "address",
+                "source": "openstreetmap",
+                "name": "35 Rue de Bourgogne",
+                "housenumber": "35",
+                "street": "Rue de Bourgogne",
+                "postalcode": "75007",
+                "confidence": 0.9,
+                "accuracy": "point",
+                "country": "France",
+                "country_a": "FRA",
+                "country_code": "fr",
+                "region": "Île-de-France",
+                "locality": "Paris",
+                "label": "35 Rue de Bourgogne, Paris, France"
+            }
+        }
+    ]
+}

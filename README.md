@@ -27,7 +27,7 @@ Free and open source, under the AGPL-3.0 license.
 
 **From the console.** Open **Extensions**, find **Pelias** and choose **Install**.
 
-**With Composer.** In the API directory of a source install:
+**With Composer.** In the `api/extensions` directory of a source install, where Fleetbase's registry is already set up:
 
 ```bash
 composer require fleetbase/pelias-api
@@ -89,6 +89,7 @@ The tests need neither Fleet-Ops nor a geocoding server. They use recorded respo
 │   │   └── Support/PeliasGeocoder.php          the settings fields and the geocoder factory
 │   ├── stubs                                Fleet-Ops stand-ins for tests and static analysis
 │   └── tests
+├── docs/listing.md                          the text of the registry listing
 ├── composer.json
 └── extension.json
 ```

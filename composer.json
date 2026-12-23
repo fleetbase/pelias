@@ -1,6 +1,6 @@
 {
     "name": "fleetbase/pelias-api",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "Pelias geocoding provider for Fleetbase",
     "keywords": [
         "fleetbase",
@@ -41,6 +41,11 @@
         "psr-4": {
             "Fleetbase\\Pelias\\Tests\\": "server/tests/"
         }
+    },
+    "archive": {
+        "exclude": [
+            "/server/stubs"
+        ]
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
